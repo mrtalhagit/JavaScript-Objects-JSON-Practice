@@ -4,7 +4,7 @@
 
 A collection of JavaScript practice exercises focused on objects, arrays of objects, functions, array methods, and data manipulation.
 
----
+-----
 
 ## 🎯 Project Overview
 
